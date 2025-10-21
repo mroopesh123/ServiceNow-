@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Training Content Management">6791f0af9320f210806af40bdd03d6cb</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Topic</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1844689_traini_0_topic</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>admin,x_1844689_traini_0.Content Contributer,x_1844689_traini_0.Content Manager</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-18 14:14:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bba2b8ef9320f210806af40bdd03d688</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Topic</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Training Content Management" source="x_1844689_traini_0">3bba2c279320f210806af40bdd03d6fa</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Content Management">3bba2c279320f210806af40bdd03d6fa</sys_scope>
+        <sys_update_name>sys_app_module_bba2b8ef9320f210806af40bdd03d688</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-18 15:41:09</sys_updated_on>
+        <timeline_page/>
+        <title>Topic</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>

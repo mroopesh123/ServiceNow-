@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_1844689_traini_0.Content Manager" name="x_1844689_traini_0.Content Manager">88ca6c279320f210806af40bdd03d62b</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-18 13:38:03</sys_created_on>
+        <sys_id>80ca6c279320f210806af40bdd03d62f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>88ca6c279320f210806af40bdd03d62b</sys_name>
+        <sys_package display_value="Training Content Management" source="x_1844689_traini_0">3bba2c279320f210806af40bdd03d6fa</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Content Management">3bba2c279320f210806af40bdd03d6fa</sys_scope>
+        <sys_update_name>sys_embedded_help_role_80ca6c279320f210806af40bdd03d62f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-18 13:38:03</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
